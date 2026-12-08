@@ -1,5 +1,5 @@
-# Consuelo y la Frecuencia Perdida
+# Consuelo: El juego
 
-Prototipo del nivel 1 (laboratorio) en Three.js + WebXR. Se juega en Mac, tablet y Meta Quest.
-
-Jugar: https://sebaaragon1977.github.io/consuelo-juego/
+Juego de terror en Three.js + WebXR, 5 niveles: laboratorio, videoclub, escuela, bosque y dique, planta de radio.
+Abrilo en https://sebaaragon1977.github.io/consuelo-juego/ (en el Quest, desde el navegador del visor, botón "Entrar en VR").
+`#nivel3`, `#nivel4`, `#nivel5` al final del link abren un nivel directo.
